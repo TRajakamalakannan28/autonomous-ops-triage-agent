@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+requests
+pandas
+python-dotenv
+pydantic
+sqlglot
+langchain-core
+langchain-google-genai
+langgraph
+langgraph-checkpoint-sqlite
